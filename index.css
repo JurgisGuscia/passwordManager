@@ -1,0 +1,243 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+body{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.hidden{
+    display: none!important;
+}
+
+.loginScreen{
+    display: flex;
+    width: 100%;
+    height: auto;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.registerScreen{
+    display: flex;
+    width: 100%;
+    height: auto;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.inputField{
+    width: 250px;
+    height: 30px;
+    outline: none;
+    padding: 3px;
+    border: solid grey 1px;
+}
+
+.loginButton{
+    width: 200px;
+    height: 40px;
+    font-size: 1.2rem;
+    background-color: #fff;
+    border: solid grey 1px;
+}
+
+.loginButton:hover{
+    cursor: pointer;
+}
+
+.registerLink{
+    font-size: 0.8rem;
+    text-decoration: underline;
+}
+
+.registerLink:hover{
+    cursor: pointer;
+}
+
+.dashBoard{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+
+}
+
+.userPanel{
+    width: 100%;
+    height: 50px;
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 20px;
+}
+
+.usernameDisplay{
+    height: 100%;
+    width: 350px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logoutButton{
+    height: 30px;
+    width: 100px;
+    background-color: #fff;
+    border: solid grey 1px;
+}
+
+.logoutButton:hover{
+    cursor: pointer;
+}  
+
+.filterInput{
+    width: 100%;
+    height: 35px;
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.filterInputField{
+    width: 250px;
+    height: 30px;
+    padding: 3px;
+    outline: none;
+    border: solid grey 1px;
+}
+.addPassword{
+    display: flex;
+    width: 20px;
+    height: 20px;
+    background-color: #fff;
+    border: solid grey 1px;
+    justify-content: center;
+    align-items: center;
+    margin-left: 10px;
+    font-size: 1.3rem;
+}
+.addPassword:hover{
+    cursor: pointer;
+}
+
+.passwordList{
+    border-top: solid grey 1px;
+    width: 100%;
+    height: 450px;
+    margin-top: 5px;
+    overflow-y: scroll;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 5px;
+}
+
+.passwordItem{
+    width: 100%;
+    height: 120px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 0px 10px;
+    border-bottom: solid grey 1px;
+    margin-bottom: 10px;
+    padding-bottom: 5px;
+    gap: 5px;
+
+}
+
+.passLineWrapper{
+    width: 100%;
+    height: 20px;
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 10px;
+    
+}
+
+.passLineTitle{
+    width: 100px;
+    height: 100%;
+    display: flex;
+    justify-content: flex-end;    
+    align-items: center;
+    font-size: 0.9rem;
+}
+
+.addPasswordScreen{
+    width: 320px;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    position: relative;
+}
+
+.controlButtonWrapper{
+    width: 100%;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.addNewPassButton{
+    width: 110px;
+    height: 30px;
+    background-color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: solid grey 1px;
+}
+
+.addNewPassButton:hover{
+    cursor: pointer;
+}
+
+.svg{
+    width: 20px;
+    height: 20px;
+}
+
+
+.svg:hover{
+    cursor: pointer;
+}
+
+#mixPass{
+    position: absolute;
+    right: 0px;
+
+}
+
+#showPass{
+    position: absolute;
+    right: -30px;
+}

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="index.css" />
+  <title>Passworder 1.0</title>
+</head>
+<body>
+
+    <div id="loginScreen" class="loginScreen">
+        <form id="loginForm" class="loginScreen">
+            <input type="text" placeholder="Username" id="usernameInputLogin" class="inputField" required />
+            <input type="password" placeholder="Password" id="passwordInputLogin" class="inputField" required />
+            <button type="submit" id="loginButton" class="loginButton">Login</button>
+        </form>
+        <span id="registerLink" class="registerLink" onClick="showRegisterScreen()">Create Account</span>
+    </div>
+
+    <div id="registerScreen" class="registerScreen hidden">
+        <form id="registerForm" class="loginScreen">
+            <input type="text" placeholder="Username" id="usernameInput" class="inputField" required />
+            <input type="password" placeholder="Password" id="passwordInput" class="inputField" required />
+            <input type="password" placeholder="Password" id="passwordInput2" class="inputField" required />
+            <button type="submit" class="loginButton">Create Account</button>
+        </form>
+        <span id="loginLink" class="registerLink" onClick="showLoginScreen()">Login</span>
+    </div>
+
+    <div id="dashBoard" class="dashBoard hidden">
+        <div id="userPanel" class="userPanel">
+                <span id="usernameDisplay" class="usernameDisplay"></span>
+                <button id="logoutButton" class="logoutButton">Logout</button>
+        </div>
+        <div id="filterInput" class="filterInput">
+            <input type="text" placeholder="Search" id="filterInputField" class="filterInputField" />
+            <button id="addPassword" class="addPassword">+</button>
+        </div>
+        <div id="passwordList" class="passwordList">
+            passes
+        </div>
+    </div>
+    
+    <div id="addPasswordScreen" class="addPasswordScreen hidden">
+        <input type="text" placeholder="Title" id="titleInput" class="inputField"/>
+        <input type="text" placeholder="URL" id="urlInput" class="inputField"/>
+        <input type="password" placeholder="Password" id="passwordAddInput" class="inputField"/>
+        <img src="./img/show.svg" id="showPass" class="svg" onMouseDown="showPassInput()" onMouseUp="hidePassInput()"/>
+        <img src="./img/mix.svg" id="mixPass" class="svg" onClick="generateStrongPassword()"/>
+        <input type="text" placeholder="Notes" id="notesInput" class="inputField"/>
+        <div class="controlButtonWrapper">
+            <button id="addNewPassButton" class="addNewPassButton">Add Password</button>
+            <button id="cancelNewPassButton" class="addNewPassButton">Cancel</button>
+        </div>
+        
+    </div>
+ 
+
+  <p id="result"></p>
+
+  <script src="renderer.js"></script>
+  <script src="services/navigation.js"></script>
+  <script>
+    document.getElementById('usernameInputLogin').addEventListener('input', (e) => {
+        e.target.setCustomValidity('');
+    });
+
+    document.getElementById('usernameInput').addEventListener('input', (e) => {
+        e.target.setCustomValidity('');
+    });
+
+    document.getElementById('passwordInput2').addEventListener('input', (e) => {
+        e.target.setCustomValidity('');
+    });
+
+     document.getElementById('passwordAddInput').addEventListener('input', (e) => {
+        e.target.setCustomValidity('');
+    });
+
+     document.getElementById('titleInput').addEventListener('input', (e) => {
+        e.target.setCustomValidity('');
+    });
+
+
+    function generateStrongPassword(){
+        document.getElementById("passwordAddInput").value = generatePassword();
+    }
+
+    function generatePassword() {
+        const chars = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789!@#$%^&*";
+        let password = "";
+        for (let i = 0; i < 25; i++) {
+            const randomIndex = Math.floor(Math.random() * chars.length);
+            password += chars[randomIndex];
+        }
+        return password;
+    }
+
+    function showPassInput(){
+        document.getElementById("passwordAddInput").type = "text";
+    }
+
+    function hidePassInput(){
+        document.getElementById("passwordAddInput").type = "password";
+    }
+    
+  </script>
+
+  
+</body>
+</html>

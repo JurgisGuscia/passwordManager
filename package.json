@@ -1,0 +1,19 @@
+{
+  "name": "informacijos_sauga_5_laboras",
+  "version": "1.0.0",
+  "description": "Local encrypted password manager",
+  "main": "main.js",
+  "scripts": {
+    "start": "electronmon ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "electron": "^41.3.0",
+    "electronmon": "^2.0.4"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0"
+  }
+}
